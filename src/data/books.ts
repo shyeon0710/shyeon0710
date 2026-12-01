@@ -1,3 +1,8 @@
+import bookBuddhaWordsImg from '../assets/images/book_buddha_words_1795495720544.jpg';
+import bookHumanActsImg from '../assets/images/book_human_acts_1795495718887.jpg';
+import bookTrendKoreaImg from '../assets/images/book_trend_korea_1795495719602.jpg';
+import editorialAuthorInterviewImg from '../assets/images/editorial_author_interview_1795495719956.jpg';
+
 export type BookCategory = '전체' | '도서' | 'eBook' | '음반/문구' | '티켓' | '단독/이벤트';
 
 export interface BookItem {
@@ -46,7 +51,7 @@ export const HERO_BOOKS: BookItem[] = [
     rating: '4.9',
     reviewCount: 4820,
     tags: ['#노벨문학상', '#한국소설'],
-    img: '/src/assets/images/book_human_acts_1795495718887.jpg',
+    img: bookHumanActsImg,
     formatLabel: '양장 특별판',
   },
   {
@@ -64,7 +69,7 @@ export const HERO_BOOKS: BookItem[] = [
     rating: '4.9',
     reviewCount: 1240,
     tags: ['#마음챙김', '#베스트셀러'],
-    img: '/src/assets/images/book_buddha_words_1795495720544.jpg',
+    img: bookBuddhaWordsImg,
     formatLabel: '종이책 · eBook',
   },
   {
@@ -82,7 +87,7 @@ export const HERO_BOOKS: BookItem[] = [
     rating: '4.8',
     reviewCount: 2150,
     tags: ['#경제경영', '#트렌드'],
-    img: '/src/assets/images/book_trend_korea_1795495719602.jpg',
+    img: bookTrendKoreaImg,
     formatLabel: '양장 초판',
   },
 ];
@@ -104,7 +109,7 @@ export const CATALOG_ITEMS: BookItem[] = [
     rating: '4.9',
     reviewCount: 3690,
     tags: ['#크레마클럽', '#eBook'],
-    img: '/src/assets/images/book_human_acts_1795495718887.jpg',
+    img: bookHumanActsImg,
     formatLabel: 'eBook 즉시열람',
   },
   {
@@ -122,7 +127,7 @@ export const CATALOG_ITEMS: BookItem[] = [
     rating: '4.8',
     reviewCount: 512,
     tags: ['#필사노트', '#단독굿즈'],
-    img: '/src/assets/images/book_buddha_words_1795495720544.jpg',
+    img: bookBuddhaWordsImg,
     formatLabel: '한정 패키지',
   },
   {
@@ -139,7 +144,7 @@ export const CATALOG_ITEMS: BookItem[] = [
     rating: '4.9',
     reviewCount: 318,
     tags: ['#북토크', '#모바일티켓'],
-    img: '/src/assets/images/book_trend_korea_1795495719602.jpg',
+    img: bookTrendKoreaImg,
     formatLabel: '모바일 티켓',
   },
   {
@@ -157,7 +162,7 @@ export const CATALOG_ITEMS: BookItem[] = [
     rating: '4.9',
     reviewCount: 428,
     tags: ['#채널예스', '#친필사인본'],
-    img: '/src/assets/images/editorial_author_interview_1795495719956.jpg',
+    img: editorialAuthorInterviewImg,
     formatLabel: 'YES24 단독',
   },
 ];
@@ -304,4 +309,4 @@ export const TRENDING_KEYWORDS = [
   { rank: 4, keyword: '초역 부처의 말', change: '+1', bookId: 1 },
 ];
 
-export const EDITORIAL_INTERVIEW_IMG = '/src/assets/images/editorial_author_interview_1795495719956.jpg';
+export const EDITORIAL_INTERVIEW_IMG = editorialAuthorInterviewImg;
