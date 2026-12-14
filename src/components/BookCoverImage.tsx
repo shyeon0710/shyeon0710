@@ -8,8 +8,17 @@ interface BookCoverImageProps {
   fallbackTitle?: string;
 }
 
+function resolveAssetUrl(url: string): string {
+  const base = import.meta.env.BASE_URL || '/';
+  if (url.startsWith('/') && !url.startsWith(base)) {
+    return `${base.replace(/\/$/, '')}${url}`;
+  }
+  return url;
+}
+
 export function BookCoverImage({ src, alt, className = '', fallbackTitle }: BookCoverImageProps) {
   const [hasError, setHasError] = useState(false);
+  const resolvedSrc = resolveAssetUrl(src);
 
   if (hasError) {
     return (
@@ -28,7 +37,7 @@ export function BookCoverImage({ src, alt, className = '', fallbackTitle }: Book
 
   return (
     <img
-      src={src}
+      src={resolvedSrc}
       alt={alt}
       referrerPolicy="no-referrer"
       onError={() => setHasError(true)}
